@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+pytesseract
+Pillow
+google-genai
+tavily-python
